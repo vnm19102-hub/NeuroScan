@@ -1,0 +1,46 @@
+{
+    "test_loss": 1.350874900817871,
+    "test_accuracy": 0.3333333432674408,
+    "precision_macro": 0.26666666666666666,
+    "recall_macro": 0.3333333333333333,
+    "f1_macro": 0.25396825396825395,
+    "class_report": {
+        "glioma": {
+            "precision": 0.6666666666666666,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.4444444444444444,
+            "support": 6.0
+        },
+        "meningioma": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 6.0
+        },
+        "notumor": {
+            "precision": 0.4,
+            "recall": 1.0,
+            "f1-score": 0.5714285714285714,
+            "support": 6.0
+        },
+        "pituitary": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 6.0
+        },
+        "accuracy": 0.3333333333333333,
+        "macro avg": {
+            "precision": 0.26666666666666666,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.25396825396825395,
+            "support": 24.0
+        },
+        "weighted avg": {
+            "precision": 0.26666666666666666,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.25396825396825395,
+            "support": 24.0
+        }
+    }
+}

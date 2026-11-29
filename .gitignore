@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Model weights (Large binaries >50MB - distribute via GitHub Releases or Git LFS)
+model/*.h5
+model/*.keras
+!model/brain_tumor_model.keras
+!model/.gitkeep
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & Editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Offline Wheels directory (large binary files)
+wheelhouse/
+
+# Raw full-scale dataset (Download separately to respect GitHub limits)
+dataset/train/*
+dataset/validation/*
+dataset/test/*
+!dataset/train/.gitkeep
+!dataset/validation/.gitkeep
+!dataset/test/.gitkeep
+
+# Streamlit cache
+.streamlit/
